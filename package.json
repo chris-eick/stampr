@@ -1,0 +1,55 @@
+{
+  "name": "stampr",
+  "version": "0.0.1",
+  "description": "TypeScript object factory library for testing",
+  "author": "Christian B. Eick",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chris-eick/stampr.git"
+  },
+  "homepage": "https://github.com/chris-eick/stampr#readme",
+  "bugs": {
+    "url": "https://github.com/chris-eick/stampr/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc -p tsconfig.check.json && vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepublishOnly": "pnpm test && pnpm build"
+  },
+  "keywords": [
+    "factory",
+    "testing",
+    "fixtures",
+    "test-data",
+    "typescript",
+    "mock-data"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "src",
+    "stampr.svg"
+  ],
+  "devDependencies": {
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "vitest": "^3.0.0"
+  }
+}

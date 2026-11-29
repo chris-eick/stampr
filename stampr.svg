@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 170 80" width="170" height="80">
+  <defs>
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="turbulence" baseFrequency="0.04" numOctaves="4" seed="1" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <filter id="rough-light" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="turbulence" baseFrequency="0.04" numOctaves="4" seed="2" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.4" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+  <g transform="translate(75,30) rotate(-3) translate(-60,-20)">
+    <g filter="url(#rough)">
+      <path d="M5,2 L113,2.4 Q117,2.2 117.3,5.5 L117.5,33 Q117.2,37.5 113.5,37.3 L5.5,37.5 Q2,37.3 2.2,34 L2,5.5 Q2.3,2.2 5,2 Z" fill="none" stroke="#D4910A" stroke-width="2.8" />
+      <path d="M9,6.2 L109.5,6 Q111.5,6.3 111.3,8 L111.5,32 Q111.2,33.5 109.5,33.7 L9.2,33.5 Q6.5,33.3 6.3,31.5 L6.5,8.5 Q6.3,6.3 9,6.2 Z" fill="none" stroke="#D4910A" stroke-width="1.2" opacity="0.8" />
+    </g>
+    <g filter="url(#rough-light)">
+      <text x="60" y="27" font-family="'Courier New', Courier, monospace" font-weight="bold" font-size="18" fill="#D4910A" text-anchor="middle" letter-spacing="3">STAMPR</text>
+    </g>
+  </g>
+</svg>
